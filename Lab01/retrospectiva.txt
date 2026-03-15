@@ -1,0 +1,36 @@
+Integrantes: Juan David Cuella, Juan Sebastian Salazar, Andrew Kevin Daza
+
+
+¿Cuál fue el tiempo total invertido en el laboratorio por cada uno de ustedes? (Horas/Hombre)
+
+No fue muy laborioso, demoramos 5 horas totales, en clase llegamos algo tarde nos quedamos y luego terminamos. No hay una estimacion por persona
+
+
+
+¿Cuál es el estado actual del laboratorio? ¿Por qué?
+
+Completado pero no estamos seguros de algunas funciones.
+
+
+
+¿Cuál consideran fue el mayor logro? ¿Por qué?
+
+Comprender el pattern matching, y darnos cuenta que la recursividad es central al igual que con Prolog.
+
+
+
+¿Cuál consideran que fue el mayor problema técnico? ¿Qué hicieron para resolverlo?
+
+El mayor problema tecnico fue correr las celdas ya que muchas veces se desconectaba sin razon y se perdia progreso
+
+
+
+¿Qué hicieron bien como equipo? ¿Qué se comprometen a hacer para mejorar los resultados?
+
+Probablemente no sepamos que criticarnos, sin embargo para mejorar podria ser llegar mas temprano a la hora de laboratorio para no quedarse mas tarde
+
+
+
+¿Qué referencias usaron? ¿Cuál fue la más útil? Incluyan citas con estándares adecuados.
+
+Realmente no hubo nececidad de usar mucho, solo un par de consultas en google con el modo de busqueda ia y ya (para explicar algunas funciones genericas).
